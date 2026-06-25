@@ -1,0 +1,72 @@
+[
+  {
+    "initiative_id": "ai_001",
+    "name": "Intelligent Document Processing (IDP)",
+    "sponsor": "COO Office",
+    "stage": "production",
+    "annual_value_estimate": 12000000,
+    "annual_cost": 2200000,
+    "one_time_investment": 3500000,
+    "start_date": "2023-01-15",
+    "target_production_date": "2024-02-01",
+    "actual_production_date": "2024-01-20",
+    "risk_level": "low",
+    "status_notes": "Live across three business units. Throughput exceeding targets; expanding to a fourth unit next quarter. Stable model performance with quarterly retraining in place."
+  },
+  {
+    "initiative_id": "ai_002",
+    "name": "RAG Knowledge Assistant",
+    "sponsor": "Customer Service",
+    "stage": "scaling",
+    "annual_value_estimate": 4500000,
+    "annual_cost": 1100000,
+    "one_time_investment": 1800000,
+    "start_date": "2023-06-01",
+    "target_production_date": "2024-03-15",
+    "actual_production_date": null,
+    "risk_level": "medium",
+    "status_notes": "Pilot successful with strong CSAT lift. Scaling blocked on data-governance sign-off for two additional knowledge sources; legal review is the critical path. Vendor token costs trending higher than budgeted."
+  },
+  {
+    "initiative_id": "ai_003",
+    "name": "Agentic Claims Triage",
+    "sponsor": "Claims Org",
+    "stage": "pilot",
+    "annual_value_estimate": 3000000,
+    "annual_cost": 1400000,
+    "one_time_investment": 2600000,
+    "start_date": "2023-09-10",
+    "target_production_date": "2024-01-31",
+    "actual_production_date": null,
+    "risk_level": "high",
+    "status_notes": "Pilot accuracy below threshold on edge cases; agent occasionally escalates incorrectly. Timeline at risk. Team requesting additional labeled data and a revised architecture. Considering a build/buy reassessment."
+  },
+  {
+    "initiative_id": "ai_004",
+    "name": "Marketing Content Generation",
+    "sponsor": "CMO Office",
+    "stage": "discovery",
+    "annual_value_estimate": 900000,
+    "annual_cost": 700000,
+    "one_time_investment": 1200000,
+    "start_date": "2024-01-05",
+    "target_production_date": "2024-09-01",
+    "actual_production_date": null,
+    "risk_level": "medium",
+    "status_notes": "Early discovery. Value case is thin relative to cost; brand-safety and review-overhead concerns raised. Recommend a go/no-go checkpoint before committing build funding."
+  },
+  {
+    "initiative_id": "ai_005",
+    "name": "Fraud Signal Augmentation",
+    "sponsor": "Risk & Fraud",
+    "stage": "production",
+    "annual_value_estimate": 8200000,
+    "annual_cost": 1600000,
+    "one_time_investment": 2400000,
+    "start_date": "2022-11-01",
+    "target_production_date": "2023-10-01",
+    "actual_production_date": "2023-09-15",
+    "risk_level": "high",
+    "status_notes": "In production and delivering strong loss-avoidance. Marked high-risk due to model-drift sensitivity and regulatory scrutiny; enhanced monitoring and a model-risk-management review are active."
+  }
+]

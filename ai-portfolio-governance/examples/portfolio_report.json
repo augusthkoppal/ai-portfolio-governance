@@ -1,0 +1,85 @@
+{
+  "summary": {
+    "total_initiatives": 5,
+    "total_annual_value": 28600000,
+    "total_annual_cost": 7000000,
+    "total_one_time_investment": 11500000,
+    "net_annual_benefit": 21600000,
+    "portfolio_roi": 1.9938461538461538,
+    "overdue_count": 2,
+    "high_risk_count": 2,
+    "by_stage": {
+      "production": 2,
+      "scaling": 1,
+      "pilot": 1,
+      "discovery": 1
+    }
+  },
+  "metrics": [
+    {
+      "initiative_id": "ai_001",
+      "name": "Intelligent Document Processing (IDP)",
+      "stage": "production",
+      "net_annual_benefit": 9800000,
+      "roi_ratio": 2.910891089108911,
+      "payback_years": 0.35714285714285715,
+      "schedule_slip_days": -12,
+      "is_overdue": false,
+      "risk_level": "low"
+    },
+    {
+      "initiative_id": "ai_002",
+      "name": "RAG Knowledge Assistant",
+      "stage": "scaling",
+      "net_annual_benefit": 3400000,
+      "roi_ratio": 2.0,
+      "payback_years": 0.5294117647058824,
+      "schedule_slip_days": 17,
+      "is_overdue": true,
+      "risk_level": "medium"
+    },
+    {
+      "initiative_id": "ai_003",
+      "name": "Agentic Claims Triage",
+      "stage": "pilot",
+      "net_annual_benefit": 1600000,
+      "roi_ratio": 0.7058823529411765,
+      "payback_years": 1.625,
+      "schedule_slip_days": 61,
+      "is_overdue": true,
+      "risk_level": "high"
+    },
+    {
+      "initiative_id": "ai_004",
+      "name": "Marketing Content Generation",
+      "stage": "discovery",
+      "net_annual_benefit": 200000,
+      "roi_ratio": 0.18181818181818182,
+      "payback_years": 6.0,
+      "schedule_slip_days": 0,
+      "is_overdue": false,
+      "risk_level": "medium"
+    },
+    {
+      "initiative_id": "ai_005",
+      "name": "Fraud Signal Augmentation",
+      "stage": "production",
+      "net_annual_benefit": 6600000,
+      "roi_ratio": 2.75,
+      "payback_years": 0.36363636363636365,
+      "schedule_slip_days": -16,
+      "is_overdue": false,
+      "risk_level": "high"
+    }
+  ],
+  "provider_used": "mock",
+  "model_used": "mock-deterministic-v1",
+  "executive_briefing": "## AI Portfolio Executive Briefing\n\n**Portfolio health: mixed.** The portfolio comprises 5 AI initiatives with an aggregate net annual benefit of $21,600,000 and a blended ROI of 1.99x. 2 initiative(s) are currently overdue and 2 are flagged high-risk.\n\n### Key Risk Flags\n- [Agentic Claims Triage] ROI of 0.71x is below break-even (1.0x) \u2014 projected costs outweigh benefits.\n- [Agentic Claims Triage] Schedule slip of 61 days exceeds the 60-day threshold.\n- [Marketing Content Generation] ROI of 0.18x is below break-even (1.0x) \u2014 projected costs outweigh benefits.\n- [Marketing Content Generation] Payback period (6.0 yrs) exceeds the 3-year guideline.\n- [Fraud Signal Augmentation] Marked high-risk while already in 'production' \u2014 warrants enhanced monitoring.\n\n### Recommended Focus\nPrioritize remediation of overdue and below-break-even initiatives; sustain investment in high-ROI programs in scaling/production.\n\nThis is a deterministic mock briefing generated without an LLM for testing. Use --provider anthropic or --provider openai for a substantive narrative.\n",
+  "risk_flags": [
+    "[Agentic Claims Triage] ROI of 0.71x is below break-even (1.0x) \u2014 projected costs outweigh benefits.",
+    "[Agentic Claims Triage] Schedule slip of 61 days exceeds the 60-day threshold.",
+    "[Marketing Content Generation] ROI of 0.18x is below break-even (1.0x) \u2014 projected costs outweigh benefits.",
+    "[Marketing Content Generation] Payback period (6.0 yrs) exceeds the 3-year guideline.",
+    "[Fraud Signal Augmentation] Marked high-risk while already in 'production' \u2014 warrants enhanced monitoring."
+  ]
+}
